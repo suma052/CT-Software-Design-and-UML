@@ -9,6 +9,8 @@ Made for the Software Engineering course, Department of ICT, Mawlana Bhashani Sc
 
 [Click Here to View UML Diagram Visualizer](https://suma052.github.io/CT-Software-Design-and-UML/)
 
+https://suma052.github.io/CT-Software-Design-and-UML/
+
 ## What is inside
 
 - Theory and definition for each diagram
